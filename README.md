@@ -18,7 +18,11 @@
   <a href="https://github.com/plushieslolll?tab=repositories"><img alt="Stars received across public repositories" src="https://img.shields.io/github/stars/plushieslolll?style=for-the-badge&amp;labelColor=311934&amp;color=8dd6be"></a>
 </p>
 
-<img src="./assets/trail.svg" width="100%" alt="A pink pixel snake follows a trail of stars">
+<p align="center">
+  <a href="https://github.com/plushieslolll/plushieslolll/actions/workflows/calendar.yml"><img src="https://raw.githubusercontent.com/plushieslolll/plushieslolll/profile-art/contributions.svg" width="100%" alt="Contribution Quest — a pink pixel snake collects each active day on my public GitHub calendar. Live stats include total contributions, active days, best streak and the past seven days."></a>
+  <br>
+  <sub>One bite per active day ✦ One point per contribution ✦ <a href="https://github.com/plushieslolll/plushieslolll/actions/workflows/calendar.yml">Daily refresh</a></sub>
+</p>
 
 <p align="center">
   <a href="./quest/start.md"><img src="./assets/lake.svg" width="100%" alt="Plush Arcade — Starfall Lake"></a>
@@ -52,4 +56,4 @@
   <p>Things I wish I’d had ten minutes ago. A reminder before a tool breaks. A way to find the portal I just walked through. A launcher that feels like opening a favorite game.</p>
 </details>
 
-<p align="center"><sub>☾ &nbsp; Goodnight from Starfall Lake &nbsp; ✦</sub></p>
+<img src="./assets/night.svg" width="100%" alt="A teddy bear and bunny toss a heart under the stars. Goodnight from Starfall Lake!">
