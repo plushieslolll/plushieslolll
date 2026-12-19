@@ -2,23 +2,54 @@
   <img src="./assets/plush.png" width="100%" alt="Plush — a teddy bear coding under a cherry tree beside a moonlit lake">
 </p>
 
-<h2 align="center">Hey, I’m Plush 🌙</h2>
-
 <p align="center">
-  I build Minecraft mods and launchers. I like cozy interfaces, pixel art,<br>
-  and little fixes that make a long survival session easier.
+  <b><a href="./quest/start.md">▶ Play Starfall Lake</a></b> &nbsp; ✦ &nbsp; <a href="https://github.com/plushieslolll?tab=repositories">Repositories</a> &nbsp; ✦ &nbsp; <a href="https://github.com/plushieslolll/plushieslolll/tree/main/assets">Pixel art</a>
 </p>
+
+<img src="./assets/console.svg" width="100%" alt="Hey, I’m Plush! I build Minecraft mods and launchers. I like little fixes for long survival runs.">
 
 <p align="center">
   <img src="./assets/inventory.svg" width="524" alt="Java, Rust, Fabric and pixel art">
+</p>
+
+<p align="center">
+  <a href="https://github.com/plushieslolll?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/plushieslolll?style=for-the-badge&amp;labelColor=311934&amp;color=f597ba"></a>
+  <a href="https://github.com/plushieslolll/plushieslolll/commits/main/"><img alt="Latest profile update" src="https://img.shields.io/github/last-commit/plushieslolll/plushieslolll?style=for-the-badge&amp;label=profile%20update&amp;labelColor=311934&amp;color=bc9cf7"></a>
+  <a href="https://github.com/plushieslolll?tab=repositories"><img alt="Stars received across public repositories" src="https://img.shields.io/github/stars/plushieslolll?style=for-the-badge&amp;labelColor=311934&amp;color=8dd6be"></a>
+</p>
+
+<img src="./assets/trail.svg" width="100%" alt="A pink pixel snake follows a trail of stars">
+
+<p align="center">
+  <a href="./quest/start.md"><img src="./assets/lake.svg" width="100%" alt="Plush Arcade — Starfall Lake"></a>
+</p>
+
+<p align="center">
+  A star fell into the lake. Now the moon won’t rise.<br>
+  <b>Two paths. Three endings. One very suspicious bunny.</b>
+</p>
+
+<p align="center">
+  <a href="./quest/start.md"><img src="./assets/play.svg" width="226" alt="Start the quest"></a>
 </p>
 
 <details>
   <summary><b>🎒 Open my inventory</b></summary>
   <br>
   <ul>
-    <li><b>In my hotbar</b> · a pickaxe with one use left</li>
-    <li><b>In my offhand</b> · a notebook full of Nether coordinates</li>
-    <li><b>In my last free slot</b> · another stack of cherry logs</li>
+    <li><b>Hotbar</b> · a pickaxe with one use left</li>
+    <li><b>Offhand</b> · a notebook full of Nether coordinates</li>
+    <li><b>Last free slot</b> · another stack of cherry logs</li>
   </ul>
+  <details>
+    <summary>Inspect the notebook</summary>
+    <p>Someone drew a tiny rabbit beside the words <i>“Three knocks. Then wait.”</i> <a href="./quest/cabin.md">Try it at the cabin →</a></p>
+  </details>
 </details>
+
+<details>
+  <summary><b>🧩 What do I like building?</b></summary>
+  <p>Things I wish I’d had ten minutes ago. A reminder before a tool breaks. A way to find the portal I just walked through. A launcher that feels like opening a favorite game.</p>
+</details>
+
+<p align="center"><sub>☾ &nbsp; Goodnight from Starfall Lake &nbsp; ✦</sub></p>
