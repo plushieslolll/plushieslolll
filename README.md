@@ -6,11 +6,20 @@
   <b><a href="./quest/start.md">▶ Play Starfall Lake</a></b> &nbsp; ✦ &nbsp; <a href="https://github.com/plushieslolll?tab=repositories">Repositories</a> &nbsp; ✦ &nbsp; <a href="https://github.com/plushieslolll/plushieslolll/tree/main/assets">Pixel art</a>
 </p>
 
-<img src="./assets/console.svg" width="100%" alt="Hey, I’m Plush! I build Minecraft mods and launchers. I like little fixes for long survival runs.">
+<a href="https://github.com/plushieslolll/linux-script-doctor"><img src="./assets/terminal.svg" width="100%" alt="Hey, I’m Plush. I build Linux tools and tiny web apps."></a>
 
-<p align="center">
-  <img src="./assets/inventory.svg" width="524" alt="Java, Rust, Fabric and pixel art">
-</p>
+### 🛠️ Tools you can use right here
+
+| Open a tool | What it does |
+| --- | --- |
+| [**Linux Script Doctor**](https://plushieslolll.github.io/linux-script-doctor/) | Fix `/bin/bash^M` errors in a local copy of your script. |
+| [**WSL Path Converter**](https://plushieslolll.github.io/linux-script-doctor/wsl.html) | Convert a list of Windows paths to Linux paths and back. |
+| [**Sugar Spectrum**](https://plushieslolll.github.io/sugar-spectrum/) | Blend two colors and copy the CSS palette. |
+| [**Moss Atlas**](https://plushieslolll.github.io/moss-atlas/) | Turn a word into a pixel island you can save. |
+
+### 🌱 Open source
+
+I’ve worked on [cross-platform image paths](https://github.com/DominikM198/UrbanFusion/pull/9), [Unix launchers](https://github.com/hamrezoffic-source/obscura-studio/pull/4) and [Python examples in Markdown](https://github.com/jesusborobia3/polars2-check/pull/6).
 
 <p align="center">
   <a href="https://github.com/plushieslolll?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/plushieslolll?style=for-the-badge&amp;labelColor=311934&amp;color=f597ba"></a>
@@ -53,7 +62,7 @@
 
 <details>
   <summary><b>🧩 What do I like building?</b></summary>
-  <p>Things I wish I’d had ten minutes ago. A reminder before a tool breaks. A way to find the portal I just walked through. A launcher that feels like opening a favorite game.</p>
+  <p>Tools for little problems I keep running into. A way to rescue a script with Windows line endings. A way to find the portal I just walked through. A launcher that feels like opening a favorite game.</p>
 </details>
 
 <img src="./assets/night.svg" width="100%" alt="A teddy bear and bunny toss a heart under the stars. Goodnight from Starfall Lake!">
