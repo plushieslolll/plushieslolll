@@ -19,6 +19,11 @@
 
 ### 🌱 Open source
 
+**Two fixes merged into [Glances](https://github.com/nicolargo/glances) · Linux system monitoring**
+
+- [ZFS memory usage](https://github.com/nicolargo/glances/pull/3949) · Quicklook now counts reclaimable ARC memory the same way as the memory panel.
+- [Large counters](https://github.com/nicolargo/glances/pull/3948) · The terminal display keeps every digit of large integers.
+
 I’ve worked on [cross-platform image paths](https://github.com/DominikM198/UrbanFusion/pull/9), [Unix launchers](https://github.com/hamrezoffic-source/obscura-studio/pull/4) and [Python examples in Markdown](https://github.com/jesusborobia3/polars2-check/pull/6).
 
 <p align="center">
