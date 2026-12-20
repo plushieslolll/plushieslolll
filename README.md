@@ -17,6 +17,9 @@
 | [**Sugar Spectrum**](https://plushieslolll.github.io/sugar-spectrum/) | Blend two colors and copy the CSS palette. |
 | [**Moss Atlas**](https://plushieslolll.github.io/moss-atlas/) | Turn a word into a pixel island you can save. |
 
+**[Browse 30 Linux command-line tools →](https://github.com/plushieslolll/plushieslolll/blob/main/linux-tools.md)**  
+Check disk space, diagnose memory pressure or preview file permissions. Each tool runs with Python 3.10+.
+
 ### 🌱 Open source
 
 **Two fixes merged into [Glances](https://github.com/nicolargo/glances) · Linux system monitoring**
