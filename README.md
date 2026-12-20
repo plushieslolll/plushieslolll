@@ -17,8 +17,11 @@
 | [**Sugar Spectrum**](https://plushieslolll.github.io/sugar-spectrum/) | Blend two colors and copy the CSS palette. |
 | [**Moss Atlas**](https://plushieslolll.github.io/moss-atlas/) | Turn a word into a pixel island you can save. |
 
-**[Browse 30 Linux command-line tools →](https://github.com/plushieslolll/plushieslolll/blob/main/linux-tools.md)**  
-Check disk space, diagnose memory pressure or preview file permissions. Each tool runs with Python 3.10+.
+**[Search 30 Linux tools and preview their output →](https://plushieslolll.github.io/linux-script-doctor/tools.html)** · [Text directory](./linux-tools.md)
+
+**Linux tip** · Seeing “No space left on device” even though `df -h` shows room? Try `df -i`. A filesystem can run out of inodes when it holds lots of small files. [See how to spot it](./linux-tools.md#where-to-start).
+
+Follow me on GitHub for small Linux utilities, fixes I contribute upstream and browser tools that keep your files local.
 
 ### 🌱 Open source
 

@@ -1,6 +1,6 @@
 # Plush Linux toolkit
 
-Pick a tool by task. Each repository includes a standalone Python script, a usage example and command-line tests. No third-party packages are required.
+[Search all 30 tools and preview commands](https://plushieslolll.github.io/linux-script-doctor/tools.html) or pick a tool by task below. Each repository includes a standalone Python script, a usage example and command-line tests. No third-party packages are required.
 
 ## Where to start
 
