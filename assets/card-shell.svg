@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 194"><title>script doctor</title>
+<style>text{font-family:monospace;text-anchor:middle}@media(prefers-reduced-motion:no-preference){.bob{animation:float 2.4s infinite ease-in-out alternate}.blink{animation:blink 1.2s infinite steps(2)}}@keyframes float{to{transform:translateY(-10px)}}@keyframes blink{50%{opacity:0}}</style>
+<rect width="280" height="194" fill="#151b32" rx="16"/>
+<path stroke="#87f5cf" stroke-width="3" d="M24 32h12m-6-6v12m207 75h10m-5-5v10" class="blink"/>
+<rect x="81" y="27" width="118" height="74" rx="7" fill="#8df0d7"/><rect x="87" y="34" width="106" height="60" fill="#17213a"/><path d="M102 49l13 12-13 12" stroke="#fbabd7" stroke-width="6" fill="none"/><path class="blink" d="M124 73h25" stroke="#87f5cf" stroke-width="6"/><path d="M140 100v10m-27 0h54" stroke="#87f5cf" stroke-width="6"/><text x="140" y="145" fill="#87f5cf" font-size="24" font-weight="bold">script doctor</text><text x="140" y="174" fill="#eee9ff" font-size="17">fix line endings</text></svg>
