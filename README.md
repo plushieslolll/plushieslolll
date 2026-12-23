@@ -13,7 +13,20 @@
 <a href="https://plushieslolll.github.io/sugar-spectrum/"><img src="./assets/card-paint.svg" width="32%" alt="sugar spectrum · mix a palette"></a>
 </p>
 
-try <code>moonlake</code> in <a href="https://plushieslolll.github.io/moss-atlas/">moss atlas</a>. the same word always brings you back to the same island.
+<details open>
+<summary><b>pick an island</b></summary>
+
+<p align="center">
+<a href="https://plushieslolll.github.io/moss-atlas/#seed=moonlake&amp;theme=night"><img src="./assets/moonlake.svg" width="32%" alt="Explore moonlake · northern lights"></a>
+<a href="https://plushieslolll.github.io/moss-atlas/#seed=petal&amp;theme=bloom"><img src="./assets/petal.svg" width="32%" alt="Explore petal · cherry bloom"></a>
+<a href="https://plushieslolll.github.io/moss-atlas/#seed=plush&amp;theme=fern"><img src="./assets/plush.svg" width="32%" alt="Explore plush · fern coast"></a>
+</p>
+
+open a map, swap its colors or send a friend the link. i like moonlake after dark.
+
+</details>
+
+[quill radar](https://plushieslolll.github.io/quill-radar/) turns a long Markdown file into a clickable outline. [script doctor](https://plushieslolll.github.io/linux-script-doctor/wsl.html) turns a Windows path into something you can paste into Bash.
 
 <details>
 <summary>~/linux</summary>
