@@ -1,32 +1,25 @@
 <p align="center">
-  <img src="./assets/plush.png" width="100%" alt="Plush — a teddy bear coding under a cherry tree beside a moonlit lake">
+  <img src="./assets/plush-after-dark.png" width="100%" alt="Plush in gothic lettering beside a stitched teddy and a heart locket over Starfall Lake">
 </p>
 
 <p align="center">
-  <b>hey, i’m plush.</b> i make little linux tools and pixel worlds.<br>
-  <a href="./quest/start.md">play starfall lake</a> · <a href="https://plushieslolll.github.io/linux-script-doctor/tools.html">linux toolbox</a> · <a href="https://github.com/plushieslolll?tab=repositories">all repos</a>
+  <b>✧　plush　/　after dark　✧</b><br>
+  i make tiny linux tools, windows overlays and pixel worlds.<br>
+  <a href="./quest/start.md">enter starfall lake</a>　†　<a href="https://plushieslolll.github.io/linux-script-doctor/tools.html">linux toolbox</a>　†　<a href="https://github.com/plushieslolll?tab=repositories">all repos</a>
 </p>
 
-<p align="center">
-<a href="https://plushieslolll.github.io/linux-script-doctor/"><img src="./assets/card-shell.svg" width="32%" alt="script doctor · fix line endings"></a>
-<a href="https://plushieslolll.github.io/moss-atlas/"><img src="./assets/card-isle.svg" width="32%" alt="moss atlas · a word → an island"></a>
-<a href="https://plushieslolll.github.io/sugar-spectrum/"><img src="./assets/card-paint.svg" width="32%" alt="sugar spectrum · mix a palette"></a>
-</p>
+---
 
-<details open>
-<summary><b>pick an island</b></summary>
+### ♡　pinned to the wall
 
-<p align="center">
-<a href="https://plushieslolll.github.io/moss-atlas/#seed=moonlake&amp;theme=night"><img src="./assets/moonlake.svg" width="32%" alt="Explore moonlake · northern lights"></a>
-<a href="https://plushieslolll.github.io/moss-atlas/#seed=petal&amp;theme=bloom"><img src="./assets/petal.svg" width="32%" alt="Explore petal · cherry bloom"></a>
-<a href="https://plushieslolll.github.io/moss-atlas/#seed=plush&amp;theme=fern"><img src="./assets/plush.svg" width="32%" alt="Explore plush · fern coast"></a>
-</p>
-
-open a map, swap its colors or send a friend the link. i like moonlake after dark.
-
-</details>
-
-[quill radar](https://plushieslolll.github.io/quill-radar/) turns a long Markdown file into a clickable outline. [script doctor](https://plushieslolll.github.io/linux-script-doctor/wsl.html) turns a Windows path into something you can paste into Bash.
+| | |
+|:---|:---|
+| [**Plush HUD**](https://github.com/plushieslolll/PlushHUD) | adjust your audio and save OBS clips over a game. windows preview. |
+| [**Plush Launcher**](https://github.com/plushieslolll/PlushLauncher) | my cherry blossom fork of OneLauncher for minecraft. |
+| [**Moss Atlas**](https://plushieslolll.github.io/moss-atlas/) | type a word and get a little island you can send to someone. |
+| [**Sugar Spectrum**](https://plushieslolll.github.io/sugar-spectrum/) | mix a palette for your next pixel world. |
+| [**Script Doctor**](https://plushieslolll.github.io/linux-script-doctor/) | rescue a shell script with windows line endings. |
+| [**Quill Radar**](https://plushieslolll.github.io/quill-radar/) | turn a long markdown file into a clickable outline. |
 
 <details>
 <summary>~/linux</summary>
@@ -48,7 +41,7 @@ Two of my patches made it into Glances. One fixed [conflicting memory readings o
 </p>
 
 <details>
-  <summary><b>🎒 Open my inventory</b></summary>
+  <summary><b>✧　open my inventory</b></summary>
   <br>
   <ul>
     <li><b>Hotbar</b> · a pickaxe with one use left</li>
@@ -61,4 +54,25 @@ Two of my patches made it into Glances. One fixed [conflicting memory readings o
   </details>
 </details>
 
-<img src="./assets/night.svg" width="100%" alt="A teddy bear and bunny toss a heart under the stars. Goodnight from Starfall Lake!">
+
+<details>
+<summary>☾　islands &amp; artwork</summary>
+
+
+
+<p align="center">
+<a href="https://plushieslolll.github.io/moss-atlas/#seed=moonlake&amp;theme=night"><img src="./assets/moonlake.svg" width="32%" alt="Explore moonlake · northern lights"></a>
+<a href="https://plushieslolll.github.io/moss-atlas/#seed=petal&amp;theme=bloom"><img src="./assets/petal.svg" width="32%" alt="Explore petal · cherry bloom"></a>
+<a href="https://plushieslolll.github.io/moss-atlas/#seed=plush&amp;theme=fern"><img src="./assets/plush.svg" width="32%" alt="Explore plush · fern coast"></a>
+</p>
+
+open a map, swap its colors or send a friend the link. i like moonlake after dark.
+
+
+[scene border on pinterest](https://www.pinterest.com/pin/banners--390616967653705830/) · [original lake banner](./assets/plush.png)
+
+<img src="./assets/night.svg" width="100%" alt="A teddy and bunny under the stars">
+
+</details>
+
+<p align="center"><sub>✧　goodnight from starfall lake　✧</sub></p>
